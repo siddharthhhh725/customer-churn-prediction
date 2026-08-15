@@ -39,4 +39,4 @@ The company should focus on customers associated with higher-risk service and pa
 
 ## Tableau Dashboard
 
-[View Tableau Dashboard]([YOUR_TABLEAU_LINK_HERE](https://public.tableau.com/app/profile/siddhartha.v6992/viz/CustomerChurnPredictionDashboard_17867934677110/Dashboard1?publish=yes))
+[ https://public.tableau.com/app/profile/siddhartha.v6992/viz/CustomerChurnPredictionDashboard_17867934677110/Dashboard1?publish=yes ]
